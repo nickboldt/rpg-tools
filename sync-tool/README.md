@@ -60,3 +60,7 @@ Linux cron:
 ## Tests
 
     npm test
+
+---
+
+_Assisted-by: pi (GLM 5.3, thinking: high)_
