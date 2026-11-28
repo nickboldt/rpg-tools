@@ -1,0 +1,17 @@
+# Copy these folders to every target, as <target>\<folder-name>\
+# Source "/path" means C:\path on Windows, /path on Linux.
+sources:
+  - /WORK/RPG/Vault 2
+  - /WORK/RPG/_MODULES and PREGENS/
+  - /WORK/RPG/Dark Matter - for players (sheets and manuals)
+
+# Each target gets every source. "d:\" is a USB drive; "//server/share" is a
+# UNC path (written with forward slashes); "\\\\server\\share" also works.
+targets:
+  - d:\
+  - //some/machine
+
+# Optional extra exclude globs (in addition to built-in junk-file ignores)
+exclude:
+  - "*.tmp"
+  - "*.bak"

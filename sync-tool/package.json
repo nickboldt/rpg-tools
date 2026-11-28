@@ -1,0 +1,8 @@
+{
+  "name": "sync-tool",
+  "version": "1.0.0",
+  "private": true,
+  "bin": { "sync": "sync.js" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "js-yaml": "^4.1.0" }
+}
